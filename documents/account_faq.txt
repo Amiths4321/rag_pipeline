@@ -1,0 +1,15 @@
+Account FAQ
+
+To reset your password, click "Forgot Password" on the login page and
+follow the emailed instructions. Password reset links expire after 1 hour.
+
+You can update your email address in Account Settings > Profile. A
+verification email will be sent to the new address before the change
+takes effect.
+
+To delete your account permanently, go to Account Settings > Privacy >
+Delete Account. This action is irreversible and removes all order
+history and saved payment methods.
+
+Two-factor authentication can be enabled under Account Settings >
+Security for additional protection against unauthorized access.
